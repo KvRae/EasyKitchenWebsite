@@ -3,487 +3,220 @@
 
 <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
-    <title>Easy kitchen</title>
-    <link rel="icon" type="image/png" sizes="488x488" href="assets/img/Android%20icon.png">
-    <link rel="icon" type="image/png" sizes="488x488" href="assets/img/Android%20icon.png">
-    <link rel="icon" type="image/png" sizes="488x488" href="assets/img/Android%20icon.png">
-    <link rel="icon" type="image/png" sizes="488x488" href="assets/img/Android%20icon.png">
-    <link rel="icon" type="image/png" sizes="488x488" href="assets/img/Android%20icon.png">
-    <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.min.css">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lora:400,700,400italic,700italic&amp;display=swap">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Cabin:700&amp;display=swap">
-    <link rel="stylesheet" href="assets/fonts/fontawesome-all.min.css">
-    <link rel="stylesheet" href="assets/fonts/font-awesome.min.css">
-    <link rel="stylesheet" href="assets/fonts/fontawesome5-overrides.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.5.2/animate.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
-    <link rel="stylesheet" href="assets/css/Incrementing-Animation.css">
-    <link rel="stylesheet" href="assets/css/Team.css">
-    <link rel="stylesheet" href="assets/css/modern-style.css">
-    <link rel="stylesheet" href="assets/css/product-design.css">
-    <link rel="stylesheet" href="assets/css/hero-enhancement.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Easy Kitchen: cook with what you have</title>
+    <meta name="description" content="Easy Kitchen is a free Android app that finds recipes for the food you already have, plans your week and guides you while you cook.">
+    <meta name="theme-color" content="#fff8ee">
+    <meta property="og:title" content="Easy Kitchen: cook with what you have">
+    <meta property="og:description" content="Find recipes for the food you already have, plan your week and cook step by step.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://kvrae.github.io/EasyKitchenWebsite/">
+    <meta property="og:image" content="https://kvrae.github.io/EasyKitchenWebsite/assets/img/logo.png">
+    <link rel="icon" type="image/png" href="assets/img/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600..800&family=Poppins:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="assets/css/site.css">
+    <script>document.documentElement.classList.add('js', matchMedia('(prefers-reduced-motion: reduce)').matches ? 'still' : 'motion')</script>
 </head>
 
-<body id="page-top" data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="77">
-    <nav class="navbar navbar-light navbar-expand-md fixed-top" id="mainNav">
-        <div class="container"><a class="navbar-brand" href=""><img src="assets/img/Android%20icon.png" height="50" alt="Easy Kitchen Logo"></a><button data-bs-toggle="collapse" class="navbar-toggler navbar-toggler-right" data-bs-target="#navbarResponsive" type="button" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation" value="Menu"><i class="fa fa-bars"></i></button>
-            <div class="collapse navbar-collapse" id="navbarResponsive">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item nav-link"><a class="nav-link active" href="#about">About</a></li>
-                    <li class="nav-item nav-link"><a class="nav-link" href="#download">download</a></li>
-                    <li class="nav-item nav-link"><a class="nav-link" href="#contact">contact</a></li>
-                </ul>
-            </div>
-        </div>
-    </nav>
-    <header class="masthead" style="position: relative; overflow: hidden;">
-        <!-- Gradient Overlay for Text Contrast -->
-        <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: linear-gradient(180deg, rgba(0,0,0,0.4) 0%, rgba(0,0,0,0.2) 50%, rgba(0,0,0,0.5) 100%); pointer-events: none; z-index: 2;"></div>
-
-        <!-- Hero Content -->
-        <div class="intro-body" style="position: relative; z-index: 3;">
-            <div class="container">
-                <div class="row">
-                    <div class="col-lg-8 mx-auto text-center">
-                        <!-- Decorative Top Element -->
-                        <div class="hero-badge" style="margin-bottom: 30px; animation: bounceIn 0.8s ease-out;">
-                            <span style="display: inline-block; padding: 10px 20px; background: rgba(255,255,255,0.2); border-radius: 50px; font-size: 0.9rem; font-weight: 600; color: white; backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.3);">
-                                🍳 Master Your Cooking Skills
-                            </span>
-                        </div>
-
-                        <!-- Main Heading -->
-                        <h1 class="hero-heading" style="font-size: clamp(3rem, 10vw, 5rem); font-weight: 900; color: white; margin-bottom: 20px; letter-spacing: -2px; text-shadow: 0 4px 20px rgba(0,0,0,0.2); line-height: 1.1;">
-                            Easy Kitchen
-                        </h1>
-
-                        <!-- Subheading -->
-                        <p class="hero-subheading" style="font-size: clamp(1.2rem, 2.5vw, 1.6rem); color: rgba(255,255,255,0.95); margin-bottom: 40px; font-weight: 300; letter-spacing: 0.5px; line-height: 1.6; max-width: 600px; margin-left: auto; margin-right: auto;">
-                            Transform Your Kitchen into a Culinary Masterpiece
-                        </p>
-
-                        <!-- Feature Pills -->
-                        <div class="hero-features" style="display: flex; justify-content: center; gap: 15px; flex-wrap: wrap; margin-bottom: 40px;">
-                            <span style="display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px; background: rgba(255,255,255,0.15); border-radius: 50px; color: white; font-size: 0.95rem; font-weight: 500; backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.2);">
-                                <i class="fas fa-book" style="font-size: 1.2rem;"></i> 326+ Recipes
-                            </span>
-                            <span style="display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px; background: rgba(255,255,255,0.15); border-radius: 50px; color: white; font-size: 0.95rem; font-weight: 500; backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.2);">
-                                <i class="fas fa-globe" style="font-size: 1.2rem;"></i> 27 Regions
-                            </span>
-                            <span style="display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px; background: rgba(255,255,255,0.15); border-radius: 50px; color: white; font-size: 0.95rem; font-weight: 500; backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.2);">
-                                <i class="fas fa-star" style="font-size: 1.2rem;"></i> 4.8 Rating
-                            </span>
-                        </div>
-
-                        <!-- CTA Button -->
-                        <div style="margin-bottom: 50px;">
-                            <a href="#about" class="hero-cta-btn" style="display: inline-block; padding: 16px 45px; background: white; color: rgba(199,10,10,0.95); border: none; border-radius: 50px; font-size: 1.1rem; font-weight: 700; text-decoration: none; box-shadow: 0 10px 30px rgba(0,0,0,0.2); transition: all 0.3s ease; cursor: pointer; letter-spacing: 0.5px;">
-                                Discover Now
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
+<body id="page-top">
+    <a class="skip" href="#about">Skip to content</a>
+    <header class="top">
+        <div class="wrap">
+            <a class="brand" href="#page-top"><img src="assets/img/logo.png" alt="" width="44" height="44">Easy Kitchen</a>
+            <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+            <nav class="menu" id="menu" aria-label="Main">
+                <a href="#about">Features</a>
+                <a href="#recipes">Recipes</a>
+                <a href="#team">Team</a>
+                <a href="#contact">Contact</a>
+                <a class="btn btn-main" href="#download">Get the app</a>
+            </nav>
         </div>
     </header>
-    <section class="product-showcase" id="about">
-        <div class="container">
-            <div class="row align-items-center g-5">
-                <div class="col-lg-6" data-aos="fade-right" data-aos-duration="800" data-aos-once="true">
-                    <div class="product-content">
-                        <span class="badge-label">✨ The Smart Way to Cook</span>
-                        <h2 class="section-title">Discover the Future of Cooking</h2>
-                        <p class="section-subtitle">Easy Kitchen transforms your cooking experience with intelligent recipe discovery, nutritional insights, and personalized meal planning—all in your pocket.</p>
 
-                        <div class="features-list">
-                            <div class="feature-item" data-aos="fade-up" data-aos-delay="100" data-aos-once="true">
-                                <div class="feature-icon">
-                                    <i class="fas fa-search"></i>
-                                </div>
-                                <div class="feature-text">
-                                    <h4>Smart Recipe Search</h4>
-                                    <p>Find recipes by ingredients, cuisine, or dietary preference in seconds</p>
-                                </div>
-                            </div>
-
-                            <div class="feature-item" data-aos="fade-up" data-aos-delay="200" data-aos-once="true">
-                                <div class="feature-icon">
-                                    <i class="fas fa-heart"></i>
-                                </div>
-                                <div class="feature-text">
-                                    <h4>Personalized Favorites</h4>
-                                    <p>Save and organize your favorite recipes for quick access anytime</p>
-                                </div>
-                            </div>
-
-                            <div class="feature-item" data-aos="fade-up" data-aos-delay="300" data-aos-once="true">
-                                <div class="feature-icon">
-                                    <i class="fas fa-leaf"></i>
-                                </div>
-                                <div class="feature-text">
-                                    <h4>Nutritional Insights</h4>
-                                    <p>Track calories, proteins, and nutrients for a healthier lifestyle</p>
-                                </div>
-                            </div>
-
-                            <div class="feature-item" data-aos="fade-up" data-aos-delay="400" data-aos-once="true">
-                                <div class="feature-icon">
-                                    <i class="fas fa-clock"></i>
-                                </div>
-                                <div class="feature-text">
-                                    <h4>Quick Meal Ideas</h4>
-                                    <p>Get dinner ready in 30 minutes or less with time-saving recipes</p>
-                                </div>
-                            </div>
-                        </div>
+    <main>
+        <section class="hero">
+            <div class="wrap">
+                <div>
+                    <h1><span class="w" style="--i:0">Dinner</span> <span class="w" style="--i:1">starts</span> <span class="w" style="--i:2">with</span> <em><span class="w" style="--i:3">what</span> <span class="w" style="--i:4">you</span> <span class="w" style="--i:5">have</span></em></h1>
+                    <p class="lead">Easy Kitchen finds recipes for the food already in your kitchen, plans your week, and stays by your side while you cook.</p>
+                    <ul class="stores">
+                        <li><a class="store" href="https://appgallery.huawei.com/#/app/C116762135"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l1 12H4zM8.5 11V7a3.500 3.500 0 0 1 7 0v4"/></svg><span><small>Download on</small>AppGallery</span></a></li>
+                        <li><a class="store" href="https://github.com/KvRae/Easy-Kitchen-Compose/releases/latest"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.630 0-12 5.373-12 12 0 5.303 3.438 9.800 8.205 11.385.6.113.820-.258.820-.577 0-.285-.010-1.040-.015-2.040-3.338.724-4.042-1.610-4.042-1.610C4.422 18.070 3.633 17.700 3.633 17.700c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.070 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.760-1.605-2.665-.300-5.466-1.332-5.466-5.930 0-1.310.465-2.380 1.235-3.220-.135-.303-.540-1.523.105-3.176 0 0 1.005-.322 3.300 1.230.960-.267 1.980-.399 3-.405 1.020.006 2.040.138 3 .405 2.280-1.552 3.285-1.230 3.285-1.230.645 1.653.240 2.873.120 3.176.765.840 1.230 1.910 1.230 3.220 0 4.610-2.805 5.625-5.475 5.920.420.360.810 1.096.810 2.220 0 1.606-.015 2.896-.015 3.286 0 .315.210.690.825.570C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span><small>Get it from</small>GitHub Releases</span></a></li>
+                        <li><span class="store soon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 3.600v16.800c0 .8.900 1.300 1.600.9l13.600-8.400c.7-.4.7-1.400 0-1.800L7.600 2.700C6.900 2.300 6 2.800 6 3.600z"/></svg><span><small>Coming soon</small>Google Play</span></span></li>
+                    </ul>
+                    <div class="facts">
+                        <div><b data-count="780">780+</b><span>recipes</span></div>
+                        <div><b data-count="60">60+</b><span>cuisines</span></div>
+                        <div><b>Free</b><span>with no ads</span></div>
                     </div>
                 </div>
-
-                <div class="col-lg-6" data-aos="fade-left" data-aos-duration="800" data-aos-once="true">
-                    <div class="phone-mockup-container">
-                        <!-- Phone Mockup with Carousel -->
-                        <div class="phone-mockup">
-                            <div class="phone-screen">
-                                <div class="phone-content">
-                                    <!-- Screenshot Carousel -->
-                                    <div class="screenshots-carousel">
-                                        <div class="screenshot-slide active" data-screen="splash">
-                                            <img src="assets/img/Splash%20Screen.png" alt="Splash Screen">
-                                        </div>
-                                        <div class="screenshot-slide" data-screen="home">
-                                            <img src="assets/img/Home%20Screen.png" alt="Home Screen">
-                                        </div>
-                                        <div class="screenshot-slide" data-screen="home-2">
-                                            <img src="assets/img/home%20screen%20%E2%80%93%202.png" alt="Home Screen 2">
-                                        </div>
-                                        <div class="screenshot-slide" data-screen="home-3">
-                                            <img src="assets/img/home%20screen%20%E2%80%93%203.png" alt="Home Screen 3">
-                                        </div>
-                                        <div class="screenshot-slide" data-screen="ingredients">
-                                            <img src="assets/img/Ingredients%20Screen.png" alt="Ingredients Screen">
-                                        </div>
-                                    </div>
-
-
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Floating Cards -->
-                        <div class="floating-card card-1" data-aos="zoom-in" data-aos-delay="300" data-aos-once="true">
-                            <div class="card-icon">📱</div>
-                            <p class="card-text">Beautiful UI</p>
-                        </div>
-                        <div class="floating-card card-2" data-aos="zoom-in" data-aos-delay="400" data-aos-once="true">
-                            <div class="card-icon">⚡</div>
-                            <p class="card-text">Easy to  Use</p>
+                <div class="stage" role="img" aria-label="Illustration of the Easy Kitchen home screen, with recipes matched to the pantry">
+                    <img class="pal" src="assets/img/illustrations/leaf.svg" alt="" width="120" height="120">
+                    <img class="pal" src="assets/img/illustrations/jar.svg" alt="" width="120" height="120">
+                    <img class="pal" src="assets/img/illustrations/basket.svg" alt="" width="120" height="120">
+                    <div class="phone">
+                        <div class="screen">
+                            <p class="hello">Good evening!</p>
+                            <p>What are we cooking today?</p>
+                            <p class="search">Search recipes</p>
+                            <div class="stats"><div><b>3-day streak</b>Keep it up</div><div><b>10 at home</b>2 to use soon</div></div>
+                            <h3>Cook with what you have</h3>
+                            <div class="cards"><div class="dish"><img src="assets/img/food/chakchouka.webp" alt="" width="520" height="520" loading="lazy"><span class="tag">You have it all</span><div><b>Chakchouka</b>Tunisian</div></div><div class="dish"><img src="assets/img/food/ramen.webp" alt="" width="520" height="520" loading="lazy"><span class="tag">Missing 1</span><div><b>Ramen Noodles</b>Chinese</div></div></div>
+                            <ul class="tabs"><li class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Home</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h12v16H6zM10 8h4M10 12h4"/></svg>Recipes</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M9 3v4M15 3v4"/></svg>Plan</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18H6zM6 10h12M9 6v1M9 13v3"/></svg>Pantry</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 13a4 4 0 1 1 1-7 4.500 4.500 0 0 1 8 0 4 4 0 1 1 1 7v7H7z"/></svg>Chef</li></ul>
                         </div>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
-    <section class="stats-section">
-        <div class="container">
-            <div class="stats-header text-center" data-aos="fade-up" data-aos-duration="800" data-aos-once="true">
-                <h2 class="stats-title">Trusted by Food Lovers Everywhere</h2>
-                <p class="stats-subtitle">Join our community and discover why Easy Kitchen is the #1 choice for home cooking</p>
-            </div>
+        </section>
 
-            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4 mt-3" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200" data-aos-once="true">
-                <div class="col">
-                    <div class="stat-card">
-                        <div class="stat-icon">
-                            <i class="fas fa-book"></i>
-                        </div>
-                        <div class="stat-number">326+</div>
-                        <div class="stat-label">Delicious Recipes</div>
-                        <p class="stat-description">Curated by culinary experts</p>
-                    </div>
-                </div>
-
-                <div class="col">
-                    <div class="stat-card">
-                        <div class="stat-icon">
-                            <i class="fas fa-globe"></i>
-                        </div>
-                        <div class="stat-number">27</div>
-                        <div class="stat-label">Food Regions</div>
-                        <p class="stat-description">From around the world</p>
-                    </div>
-                </div>
-
-                <div class="col">
-                    <div class="stat-card">
-                        <div class="stat-icon">
-                            <i class="fas fa-users"></i>
-                        </div>
-                        <div class="stat-number">10K+</div>
-                        <div class="stat-label">Active Users</div>
-                        <p class="stat-description">Growing daily</p>
-                    </div>
-                </div>
-
-                <div class="col">
-                    <div class="stat-card">
-                        <div class="stat-icon">
-                            <i class="fas fa-star"></i>
-                        </div>
-                        <div class="stat-number">4.8★</div>
-                        <div class="stat-label">App Rating</div>
-                        <p class="stat-description">Highly appreciated</p>
-                    </div>
+        <section class="scene">
+            <div class="pin">
+                <h2><span>Start with what you have.</span> <span>Let the app find the recipe.</span> <span>Sit down to chakchouka.</span></h2>
+                <div class="kitchen" aria-hidden="true">
+                    <svg class="pot" viewBox="0 0 340 230"><path d="M44 82H22a14 14 0 0 0 0 28h22M296 82h22a14 14 0 0 1 0 28h-22" fill="none" stroke="#93300f" stroke-width="13"/><ellipse cx="170" cy="50" rx="134" ry="28" fill="#93300f"/><ellipse cx="170" cy="53" rx="118" ry="20" fill="#5a1c08"/></svg>
+                    <img class="drop" src="assets/img/food/drop-tomato.webp" alt="" width="130" height="130" style="--x:-31;--y:-34;--a:-14deg"><img class="drop" src="assets/img/food/drop-onion.webp" alt="" width="130" height="130" style="--x:30;--y:-38;--a:12deg"><img class="drop" src="assets/img/food/drop-red_pepper.webp" alt="" width="130" height="130" style="--x:-39;--y:-6;--a:-24deg"><img class="drop" src="assets/img/food/drop-garlic.webp" alt="" width="130" height="130" style="--x:38;--y:-9;--a:18deg"><img class="drop" src="assets/img/food/drop-eggs.webp" alt="" width="130" height="130" style="--x:-11;--y:-37;--a:10deg">
+                    <img class="plate" src="assets/img/food/chakchouka.webp" alt="" width="520" height="520">
+                    <svg class="pot front" viewBox="0 0 340 230"><path d="M36 50a134 28 0 0 0 268 0v116q0 54-54 54H90q-54 0-54-54z" fill="#e4572e"/><path d="M36 50a134 28 0 0 0 268 0v15a134 28 0 0 1-268 0z" fill="#ff8a63"/><path d="M60 112v50q0 30 26 34" fill="none" stroke="#ff8a63" stroke-width="9" stroke-linecap="round"/><circle cx="138" cy="136" r="8" fill="#2b1c15"/><circle cx="202" cy="136" r="8" fill="#2b1c15"/><path d="M154 150q16 17 32 0" fill="none" stroke="#2b1c15" stroke-width="6" stroke-linecap="round"/><ellipse cx="118" cy="154" rx="12" ry="7" fill="#b93c1a" opacity=".45"/><ellipse cx="222" cy="154" rx="12" ry="7" fill="#b93c1a" opacity=".45"/></svg>
+                    <svg class="steam" viewBox="0 0 200 120" fill="none" stroke="#f2a541" stroke-width="9" stroke-linecap="round"><path d="M50 110q-22-24 0-48t0-48"/><path d="M100 110q-22-24 0-48t0-48"/><path d="M150 110q-22-24 0-48t0-48"/></svg>
                 </div>
             </div>
-        </div>
-    </section>
-    <section class="download-section" id="download">
-        <div class="download-overlay"></div>
-        <div class="container position-relative">
-            <div class="row">
-                <div class="col-lg-10 mx-auto text-center" data-aos="fade-up" data-aos-duration="800" data-aos-once="true">
-                    <div class="download-badge" data-aos="zoom-in" data-aos-duration="600" data-aos-once="true">
-                        <i class="fas fa-mobile-alt"></i> Download Now
-                    </div>
-                    <h2 class="download-title">Start Cooking Better Today</h2>
-                    <p class="download-subtitle">Get instant access to 326+ recipes, personalized meal planning, and nutritional insights. Join thousands of satisfied home cooks.</p>
+        </section>
 
-                    <div class="download-features mt-5" data-aos="fade-up" data-aos-delay="200" data-aos-once="true">
-                        <span class="download-feature"><i class="fas fa-check-circle"></i> Free Forever</span>
-                        <span class="download-feature"><i class="fas fa-check-circle"></i> No Ads</span>
-                        <span class="download-feature"><i class="fas fa-check-circle"></i> Offline Access</span>
+        <section class="section" id="about">
+            <div class="wrap">
+                <div class="row rise">
+                    <div>
+                        <h2>Your pantry, turned into dinner</h2>
+                        <p class="lead">Tell the app what’s in your kitchen and it shows what you can cook right now, and what’s missing for the rest.</p>
+                        <ul class="ticks"><li>Photograph your fridge to add food in seconds</li><li>See what to use soon, before it goes to waste</li><li>Send missing ingredients to your shopping list</li></ul>
                     </div>
+                    <div class="show"><div class="panel">
+                        <p class="panel-title">My pantry <span>10 items</span></p>
+                        <ul class="items"><li><img src="assets/img/food/i-tomato.webp" alt="" width="46" height="46" loading="lazy">Tomato<span class="when soon">Use today</span></li><li><img src="assets/img/food/i-spinach.webp" alt="" width="46" height="46" loading="lazy">Spinach<span class="when soon">2 days left</span></li><li><img src="assets/img/food/i-eggs.webp" alt="" width="46" height="46" loading="lazy">Eggs<span class="when">Fresh</span></li><li><img src="assets/img/food/i-onion.webp" alt="" width="46" height="46" loading="lazy">Onion<span class="when">Fresh</span></li></ul>
+                        <div class="match"><img src="assets/img/food/chakchouka.webp" alt="" width="58" height="58" loading="lazy"><p><b>Chakchouka</b>Uses your tomatoes and eggs</p></div>
+                    </div></div>
+                </div>
 
-                    <div class="download-buttons mt-5" data-aos="fade-up" data-aos-delay="400" data-aos-once="true">
-                        <a class="btn btn-primary btn-lg download-btn android-btn" href="https://appgallery.huawei.com/#/app/C116762135" download="EasyKitchen.apk">
-                            <i class="fab fa-android"></i>
-                            <span>Download for Android</span>
-                        </a>
-                        <a class="btn btn-secondary btn-lg download-btn ios-btn">
-                            <i class="fab fa-apple"></i>
-                            <span>Coming Soon for iOS</span>
-                        </a>
+                <div class="row rise">
+                    <div>
+                        <h2>One plan, one shopping list</h2>
+                        <p class="lead">Choose meals for the week and the shopping list writes itself, leaving out what you already have.</p>
+                        <ul class="ticks"><li>Plan breakfast, lunch and dinner</li><li>Scan your receipt to tick off what you bought</li><li>Move your shopping straight to the pantry</li></ul>
                     </div>
+                    <div class="show saffron"><div class="panel">
+                        <p class="panel-title">This week <span>3 dinners</span></p>
+                        <ul class="week"><li><span class="day">Mon</span><img src="assets/img/food/padthai.webp" alt="" width="46" height="46" loading="lazy">Pad Thai</li><li><span class="day">Wed</span><img src="assets/img/food/adana.webp" alt="" width="46" height="46" loading="lazy">Adana kebab</li><li><span class="day">Fri</span><img src="assets/img/food/paella.webp" alt="" width="46" height="46" loading="lazy">Paella</li></ul>
+                        <ul class="shop"><li class="got">Rice noodles</li><li>Lamb mince</li><li>Prawns</li></ul>
+                    </div></div>
+                </div>
 
-                    <p class="download-note mt-4" data-aos="fade-up" data-aos-delay="600" data-aos-once="true">
-                        <i class="fas fa-info-circle"></i> Available for Android 8.0+
-                    </p>
+                <div class="row rise">
+                    <div>
+                        <h2>Cook mode keeps your place</h2>
+                        <p class="lead">One big, clear step at a time. The screen stays on and timers are ready when a step needs one. Try it here.</p>
+                        <ul class="ticks"><li>Follow along without scrolling</li><li>Start a timer straight from the step</li><li>Ask the chef for help with the step you’re on</li></ul>
+                    </div>
+                    <div class="show herb"><div class="panel cook">
+                        <p class="panel-title">Chakchouka</p>
+                        <div aria-live="polite"><p class="step">Step 1 of 4</p><div class="bar"><i></i></div><p class="text">Slice the onion and soften it in olive oil over a medium heat until golden.</p></div>
+                        <button class="btn timer" type="button">Start 5 min timer</button>
+                        <div class="pair"><button class="btn btn-soft back" type="button" disabled>Back</button><button class="btn btn-main next" type="button">Next</button></div>
+                    </div></div>
+                </div>
+
+                <div class="row rise">
+                    <div>
+                        <h2>A chef who knows your kitchen</h2>
+                        <p class="lead">Ask the AI chef about swaps, techniques or tonight’s dinner. It can take your diet and pantry into account.</p>
+                        <ul class="ticks"><li>Get ideas from the food you have</li><li>Find a swap when something is missing</li><li>Rescue a dish that isn’t going to plan</li></ul>
+                    </div>
+                    <div class="show"><div class="panel chat">
+                        <p class="aware">Using your diet &amp; pantry</p>
+                        <p class="me">What can I use instead of eggs in baking?</p>
+                        <p class="chef">For most cakes, mash half a ripe banana for each egg. You have two bananas to use soon, so it’s a good day for it!</p>
+                        <p class="me">Perfect, thank you!</p>
+                    </div></div>
                 </div>
             </div>
-        </div>
-    </section>
-    <section id="team" class="team-section">
-        <div class="container">
-            <div class="text-center mb-5" data-aos="fade-up" data-aos-duration="800" data-aos-once="true">
-                <h2 class="team-heading">Crafted by Passionate Developers</h2>
-                <p class="team-subheading">Meet the talented team behind Easy Kitchen</p>
-            </div>
+        </section>
 
-            <!-- Karam's Card -->
-            <div class="team-card" data-aos="fade-up" data-aos-delay="100" data-aos-once="true">
-                <div class="team-img-wrapper">
-                    <img class="team-img" src="assets/img/karam.png" alt="Karam Mannai">
-                    <div class="team-overlay">
-                        <div class="team-socials">
-                            <a href="https://github.com/KvRae" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
-                            <a href="https://www.facebook.com/KaramMannai/" target="_blank" title="Facebook"><i class="fab fa-facebook"></i></a>
-                            <a href="https://www.linkedin.com/in/karam-mannai/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                        </div>
+        <section class="section extras">
+            <div class="wrap">
+                <div class="head rise"><h2>The little things that make it yours</h2></div>
+                <div class="grid rise">
+                    <div class="card wide a"><div><h3>Recipes that fit your diet</h3><p>Set your diet and allergies once. Recipes that don’t match are hidden or clearly marked.</p></div><img src="assets/img/illustrations/leaf.svg" alt="" width="120" height="120"></div>
+                    <div class="card wide b"><div><h3>Time, level and calories</h3><p>See an estimate of how long a recipe takes, how hard it is and what’s in a serving.</p></div><img style="border-radius:50%" src="assets/img/illustrations/meal-pot.svg" alt="" width="120" height="120"></div>
+                    <div class="card"><h3>Cooking journal</h3><p>Rate what you cook, add notes for next time and keep your streak going.</p></div>
+                    <div class="card"><h3>Recipe cards to share</h3><p>Send a recipe to friends as a good-looking picture.</p></div>
+                    <div class="card"><h3>Three languages</h3><p>Use the app in English, French or Arabic, in a light or dark theme. Recipes are in English.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section recipes" id="recipes">
+            <div class="pin">
+                <div class="wrap head rise"><h2>A world of flavours</h2><p class="lead">From Tunis to Tokyo, there’s always something new to try.</p></div>
+                <ul class="strip" tabindex="0" aria-label="A few of the recipes">
+                    <li class="dish"><img src="assets/img/food/chakchouka.webp" alt="" width="520" height="520" loading="lazy"><div><b>Chakchouka</b>Tunisian</div></li>
+                    <li class="dish"><img src="assets/img/food/tagine.webp" alt="" width="520" height="520" loading="lazy"><div><b>Lamb Tagine</b>Moroccan</div></li>
+                    <li class="dish"><img src="assets/img/food/paella.webp" alt="" width="520" height="520" loading="lazy"><div><b>Paella</b>Spanish</div></li>
+                    <li class="dish"><img src="assets/img/food/feijoada.webp" alt="" width="520" height="520" loading="lazy"><div><b>Feijoada</b>Brazilian</div></li>
+                    <li class="dish"><img src="assets/img/food/jerk.webp" alt="" width="520" height="520" loading="lazy"><div><b>Jerk Chicken</b>Jamaican</div></li>
+                    <li class="dish"><img src="assets/img/food/seswaa.webp" alt="" width="520" height="520" loading="lazy"><div><b>Seswaa</b>Motswana</div></li>
+                    <li class="dish"><img src="assets/img/food/moussaka.webp" alt="" width="520" height="520" loading="lazy"><div><b>Moussaka</b>Greek</div></li>
+                    <li class="dish"><img src="assets/img/food/adana.webp" alt="" width="520" height="520" loading="lazy"><div><b>Adana Kebab</b>Turkish</div></li>
+                    <li class="dish"><img src="assets/img/food/biryani.webp" alt="" width="520" height="520" loading="lazy"><div><b>Lamb Biryani</b>Indian</div></li>
+                    <li class="dish"><img src="assets/img/food/padthai.webp" alt="" width="520" height="520" loading="lazy"><div><b>Pad Thai</b>Thai</div></li>
+                    <li class="dish"><img src="assets/img/food/pho.webp" alt="" width="520" height="520" loading="lazy"><div><b>Beef Pho</b>Vietnamese</div></li>
+                    <li class="dish"><img src="assets/img/food/katsu.webp" alt="" width="520" height="520" loading="lazy"><div><b>Katsu Chicken Curry</b>Japanese</div></li>
+                    <li class="dish"><img src="assets/img/food/sushi.webp" alt="" width="520" height="520" loading="lazy"><div><b>Sushi</b>Japanese</div></li>
+                </ul>
+                <div class="route" aria-hidden="true"><span>Tunis</span><i></i><span>Tokyo</span></div>
+            </div>
+        </section>
+
+        <section id="download">
+            <div class="wrap">
+                <div class="get">
+                    <div>
+                        <h2>What’s for dinner tonight?</h2>
+                        <p>Open your fridge, open Easy Kitchen, and find out.</p>
+                        <ul class="stores">
+                        <li><a class="store" href="https://appgallery.huawei.com/#/app/C116762135"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l1 12H4zM8.5 11V7a3.500 3.500 0 0 1 7 0v4"/></svg><span><small>Download on</small>AppGallery</span></a></li>
+                        <li><a class="store" href="https://github.com/KvRae/Easy-Kitchen-Compose/releases/latest"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.630 0-12 5.373-12 12 0 5.303 3.438 9.800 8.205 11.385.6.113.820-.258.820-.577 0-.285-.010-1.040-.015-2.040-3.338.724-4.042-1.610-4.042-1.610C4.422 18.070 3.633 17.700 3.633 17.700c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.070 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.760-1.605-2.665-.300-5.466-1.332-5.466-5.930 0-1.310.465-2.380 1.235-3.220-.135-.303-.540-1.523.105-3.176 0 0 1.005-.322 3.300 1.230.960-.267 1.980-.399 3-.405 1.020.006 2.040.138 3 .405 2.280-1.552 3.285-1.230 3.285-1.230.645 1.653.240 2.873.120 3.176.765.840 1.230 1.910 1.230 3.220 0 4.610-2.805 5.625-5.475 5.920.420.360.810 1.096.810 2.220 0 1.606-.015 2.896-.015 3.286 0 .315.210.690.825.570C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span><small>Get it from</small>GitHub Releases</span></a></li>
+                        <li><span class="store soon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 3.600v16.800c0 .8.900 1.300 1.600.9l13.600-8.400c.7-.4.7-1.400 0-1.800L7.600 2.700C6.900 2.300 6 2.800 6 3.600z"/></svg><span><small>Coming soon</small>Google Play</span></span></li>
+                    </ul>
+                        <p class="note">For Android 8.0 and later. An iOS version is coming.</p>
                     </div>
-                </div>
-                <div class="team-content">
-                    <h3 class="team-name">Karam Mannai</h3>
-                    <p class="team-role">Lead Mobile Developer</p>
-                    <span class="team-tech">Android Expert</span>
-                    <p class="team-bio">Expert in Android development with a passion for creating intuitive and performant mobile experiences that users love.</p>
-                    <a href="https://github.com/KvRae" target="_blank" class="team-cta">
-                        View Projects <i class="fas fa-arrow-right"></i>
-                    </a>
+                    <img src="assets/img/illustrations/meal-bowl.svg" alt="" width="240" height="240">
                 </div>
             </div>
+        </section>
 
-            <!-- Yassin's Card -->
-            <div class="team-card" data-aos="fade-up" data-aos-delay="200" data-aos-once="true">
-                <div class="team-img-wrapper">
-                    <img class="team-img" src="assets/img/yassin.jpeg" alt="Med. Yassin Khabtheni">
-                    <div class="team-overlay">
-                        <div class="team-socials">
-                            <a href="https://github.com/medyassin-khabthani" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
-                            <a href="https://www.facebook.com/yassin.khabthani" target="_blank" title="Facebook"><i class="fab fa-facebook"></i></a>
-                            <a href="#" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                        </div>
-                    </div>
+        <section class="section" id="team">
+            <div class="wrap">
+                <div class="head rise"><h2>Made by two people who love to cook</h2></div>
+                <div class="people rise">
+                    <div class="person"><img src="assets/img/karam.png" alt="Karam Mannai" width="112" height="112" loading="lazy"><div><h3>Karam Mannai</h3><p>Android developer</p><p class="links"><a href="https://github.com/KvRae">GitHub</a><a href="https://www.linkedin.com/in/karam-mannai/">LinkedIn</a><a href="https://www.facebook.com/KaramMannai/">Facebook</a></p></div></div>
+                    <div class="person"><img src="assets/img/yassin.jpeg" alt="Med. Yassin Khabtheni" width="112" height="112" loading="lazy"><div><h3>Med. Yassin Khabtheni</h3><p>iOS developer</p><p class="links"><a href="https://github.com/medyassin-khabthani">GitHub</a><a href="https://www.facebook.com/yassin.khabthani">Facebook</a></p></div></div>
                 </div>
-                <div class="team-content">
-                    <h3 class="team-name">Med. Yassin Khabtheni</h3>
-                    <p class="team-role">Lead Mobile Developer</p>
-                    <span class="team-tech">iOS Specialist</span>
-                    <p class="team-bio">iOS specialist dedicated to delivering elegant solutions and seamless user interfaces that exceed expectations.</p>
-                    <a href="https://github.com/medyassin-khabthani" target="_blank" class="team-cta">
-                        View Projects <i class="fas fa-arrow-right"></i>
-                    </a>
+                <div class="community rise" id="contact">
+                    <div><h2>Tell us what you think</h2><p class="lead">Easy Kitchen is developed in the open. Share an idea, report a problem or look at the code.</p></div>
+                    <div class="actions"><a class="btn btn-main" href="https://github.com/KvRae/Easy-Kitchen-Android/discussions">Join the discussion</a><a class="btn btn-soft" href="https://github.com/KvRae/Easy-Kitchen-Compose">View the code</a></div>
                 </div>
             </div>
-
-            <div class="mt-5" data-aos="fade-up" data-aos-delay="300" data-aos-once="true">
-                <p class="team-description text-center">
-                    Easy Kitchen combines thoughtful design, cutting-edge technology, and a deep understanding of home cooking to deliver an unparalleled mobile experience. Our mission is to make cooking easier, healthier, and more enjoyable for everyone.
-                </p>
-            </div>
-        </div>
-    </section>
-    <section class="contact-section" id="contact">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-8 mx-auto text-center" data-aos="fade-up" data-aos-duration="800" data-aos-once="true">
-                    <h2 class="contact-title">Join Our Community</h2>
-                    <p class="contact-subtitle">Have feedback or want to contribute? Connect with us on GitHub and be part of the Easy Kitchen journey.</p>
-
-                    <div class="contact-features mt-5" data-aos="fade-up" data-aos-delay="200" data-aos-once="true">
-                        <div class="contact-feature-item">
-                            <i class="fas fa-comments"></i>
-                            <h4>Community Discussions</h4>
-                            <p>Share ideas and feedback with other cooking enthusiasts</p>
-                        </div>
-                        <div class="contact-feature-item">
-                            <i class="fas fa-code-branch"></i>
-                            <h4>Open Source</h4>
-                            <p>Contribute to our GitHub repository and help improve the app</p>
-                        </div>
-                        <div class="contact-feature-item">
-                            <i class="fas fa-heart"></i>
-                            <h4>Community Driven</h4>
-                            <p>Built by developers who love cooking and technology</p>
-                        </div>
-                    </div>
-
-                    <div class="contact-buttons mt-5" data-aos="fade-up" data-aos-delay="400" data-aos-once="true">
-                        <a class="btn btn-contact btn-primary" href="https://github.com/KvRae/Easy-Kitchen-Android/discussions" target="_blank">
-                            <i class="fas fa-comments"></i> View Discussions
-                        </a>
-                        <a class="btn btn-contact btn-secondary" href="https://github.com/KvRae/Easy-Kitchen-Compose" target="_blank">
-                            <i class="fab fa-github"></i> GitHub Repository
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <footer>
-        <div class="container text-center">
-            <p>Copyright ©&nbsp;Easy Kitchen 2023</p>
-            <p style="margin-top: 10px;">
-                <a href="terms.html" style="color: rgba(255, 255, 255, 0.7); margin: 0 10px; text-decoration: none; transition: color 0.3s ease;">Terms & Conditions</a>
-                <span style="color: rgba(255, 255, 255, 0.4);">|</span>
-                <a href="privacy.html" style="color: rgba(255, 255, 255, 0.7); margin: 0 10px; text-decoration: none; transition: color 0.3s ease;">Privacy Policy</a>
-            </p>
+        </section>
+    </main>
+    <footer class="foot">
+        <div class="wrap">
+            <p>© 2023–2026 Easy Kitchen. Recipes and photos from <a href="https://www.themealdb.com/">TheMealDB</a>.</p>
+            <nav aria-label="Legal"><a href="terms.html">Terms &amp; Conditions</a><a href="privacy.html">Privacy Policy</a></nav>
         </div>
     </footer>
-    <script src="assets/bootstrap/js/bootstrap.min.js"></script>
-    <script src="assets/js/bs-init.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
-    <script src="assets/js/grayscale.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
-    <script src="assets/js/Incrementing-Animation.js"></script>
-    <script src="assets/js/modern-interactions.js"></script>
-    <script src="assets/js/carousel.js"></script>
-
-    <!-- Screenshot Carousel Script - Enhanced with Mobile Support -->
-    <script>
-        document.addEventListener('DOMContentLoaded', function() {
-            let currentScreenIndex = 0;
-            const screens = document.querySelectorAll('.screenshot-slide');
-            let autoPlayTimer;
-            let touchStartX = 0;
-            let touchEndX = 0;
-
-            function showScreen(index) {
-                if (screens.length === 0) return;
-
-                // Ensure index is within bounds
-                index = (index + screens.length) % screens.length;
-
-                // Remove active class from all slides
-                screens.forEach(screen => screen.classList.remove('active'));
-
-                // Add active class to current slide
-                if (screens[index]) {
-                    screens[index].classList.add('active');
-                    currentScreenIndex = index;
-                }
-
-                // Reset auto-play timer
-                resetAutoPlay();
-            }
-
-            function nextScreen() {
-                const nextIndex = (currentScreenIndex + 1) % screens.length;
-                showScreen(nextIndex);
-            }
-
-            function prevScreen() {
-                const prevIndex = (currentScreenIndex - 1 + screens.length) % screens.length;
-                showScreen(prevIndex);
-            }
-
-            function resetAutoPlay() {
-                clearTimeout(autoPlayTimer);
-                autoPlayTimer = setTimeout(() => {
-                    nextScreen();
-                }, 5000); // Change screen every 5 seconds
-            }
-
-            // Touch support for mobile swipe
-            const phoneContent = document.querySelector('.phone-content');
-            if (phoneContent) {
-                phoneContent.addEventListener('touchstart', function(e) {
-                    touchStartX = e.changedTouches[0].screenX;
-                    clearTimeout(autoPlayTimer);
-                });
-
-                phoneContent.addEventListener('touchend', function(e) {
-                    touchEndX = e.changedTouches[0].screenX;
-                    handleSwipe();
-                });
-
-                // Pause autoplay on mouse enter
-                phoneContent.addEventListener('mouseenter', () => clearTimeout(autoPlayTimer));
-                phoneContent.addEventListener('mouseleave', () => resetAutoPlay());
-            }
-
-            function handleSwipe() {
-                // Swipe left - next slide
-                if (touchStartX - touchEndX > 50) {
-                    nextScreen();
-                }
-                // Swipe right - previous slide
-                else if (touchEndX - touchStartX > 50) {
-                    prevScreen();
-                }
-            }
-
-            // Keyboard navigation
-            document.addEventListener('keydown', (e) => {
-                if (e.key === 'ArrowLeft') prevScreen();
-                if (e.key === 'ArrowRight') nextScreen();
-            });
-
-            // Make functions globally accessible for carousel controls
-            window.nextScreen = nextScreen;
-            window.prevScreen = prevScreen;
-            window.showScreen = showScreen;
-
-            // Start auto-play on page load
-            if (screens.length > 0) {
-                showScreen(0);
-                resetAutoPlay();
-            }
-        });
-    </script>
+    <script src="assets/js/site.js" defer></script>
 </body>
 
 </html>
