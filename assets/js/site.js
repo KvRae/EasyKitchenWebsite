@@ -61,11 +61,6 @@
   };
 
   if (moving) {
-    scenes.push({
-      target: () => clamp(scrollY / Math.max(1, document.documentElement.scrollHeight - innerHeight)),
-      draw: (value) => top.style.setProperty('--read', value)
-    });
-
     const stage = document.querySelector('.stage');
     if (stage) {
       const pointer = { x: 0, y: 0 };

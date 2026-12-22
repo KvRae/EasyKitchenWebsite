@@ -238,7 +238,6 @@ a.store:active { transform: scale(.97); }
 
 /* Motion. Everything here needs .motion, set only when JavaScript runs and the visitor
    hasn't asked for reduced motion, so the page is complete without it. */
-.motion .top::after { content: ""; position: absolute; left: 0; bottom: -2px; width: 100%; height: 3px; background: var(--tomato); transform: scaleX(var(--read, 0)); transform-origin: left; }
 .motion .w { display: inline-block; animation: word .8s cubic-bezier(.2, .9, .3, 1.15) calc(var(--i) * 80ms) both; }
 @keyframes word { from { opacity: 0; transform: translateY(.6em) rotate(5deg); } }
 .motion .hero .lead, .motion .hero .stores, .motion .facts { animation: enter .8s .5s cubic-bezier(.2, .8, .3, 1) both; }
