@@ -487,6 +487,32 @@
     wake();
   }
 
+  // A pinch of herbs and spices falls where the mouse clicks.
+  if (moving) {
+    const spices = ['#55884a', '#e4572e', '#7aa86c', '#f2a541', '#55884a', '#b93c1a', '#f2a541', '#7aa86c'];
+    addEventListener('pointerdown', (event) => {
+      const onPage = event.clientX < document.documentElement.clientWidth;
+      if (event.pointerType !== 'mouse' || event.button !== 0 || !onPage) return;
+      spices.forEach((colour, i) => {
+        const bit = document.createElement('i');
+        bit.className = i % 2 ? 'pinch' : 'pinch herb';
+        bit.setAttribute('aria-hidden', 'true');
+        bit.style.cssText = `left:${event.clientX}px;top:${event.clientY}px;--c:${colour}`;
+        document.body.append(bit);
+        const angle = (i + Math.random()) / spices.length * Math.PI * 2;
+        const far = 20 + Math.random() * 22;
+        const x = Math.cos(angle) * far;
+        const y = Math.sin(angle) * far - 12;
+        const turn = Math.random() * 360;
+        bit.animate([
+          { transform: 'scale(.3)', opacity: 1, easing: 'cubic-bezier(.1, .7, .4, 1)' },
+          { transform: `translate(${x}px, ${y}px) rotate(${turn}deg)`, opacity: 1, offset: .4, easing: 'ease-in' },
+          { transform: `translate(${x * 1.2}px, ${y + 46}px) rotate(${turn * 2}deg) scale(.6)`, opacity: 0 }
+        ], { duration: 650 + Math.random() * 250 }).onfinish = () => bit.remove();
+      });
+    });
+  }
+
   const cook = document.querySelector('.cook');
   if (!cook) return;
   const steps = [

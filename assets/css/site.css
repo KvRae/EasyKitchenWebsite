@@ -359,6 +359,37 @@ a.store:active { transform: scale(.97); }
 .motion .get { transform: scale(calc(.86 + var(--grow, 0) * .14)); }
 .motion .get img { transform: rotate(calc(var(--grow, 0) * 40deg - 40deg)) scale(calc(.7 + var(--grow, 0) * .3)); }
 
+/* Kitchen tools for a mouse: a wooden spoon to point, a fork for anything you can press
+   (it takes a bite while pressed) and a rolling pin to scroll. Touch screens keep their own. */
+@media (hover: hover) and (pointer: fine) {
+  html { cursor: url("../img/cursors/spoon.svg") 5 5, auto; }
+  .legal :is(p, li) { cursor: text; }
+  :is(a, button, .btn, .burger):not(:disabled) { cursor: url("../img/cursors/fork.svg") 5 5, pointer; }
+  :is(a, button, .btn, .burger):not(:disabled):active { cursor: url("../img/cursors/fork-bite.svg") 5 5, pointer; }
+  .pair .btn:disabled { cursor: inherit; }
+
+  html::-webkit-scrollbar { width: 18px; }
+  html::-webkit-scrollbar-track { background: var(--cream-deep); }
+  html::-webkit-scrollbar-thumb {
+    --wood: #c98142, #efb678 35%, #d9924e 65%, #b46f32;
+    min-height: 110px;
+    background:
+      url("../img/cursors/pin-top.svg") top / 18px 24px no-repeat,
+      url("../img/cursors/pin-bottom.svg") bottom / 18px 24px no-repeat,
+      linear-gradient(90deg, var(--wood)) center / 14px calc(100% - 46px) no-repeat;
+  }
+  html::-webkit-scrollbar-thumb:hover { --wood: #d08a45, #ffd093 35%, #eba65c 65%, #bd7737; }
+  html::-webkit-scrollbar-thumb:active { --wood: #b46f32, #dc9c5a 35%, #c07c3c 65%, #985a26; }
+  /* Firefox can only colour its scroll bar */
+  @supports not selector(::-webkit-scrollbar) {
+    html { scrollbar-color: #c98142 var(--cream-deep); }
+  }
+}
+
+/* A pinch of seasoning where the mouse clicks */
+.pinch { position: fixed; z-index: 50; width: 7px; height: 7px; margin: -3px; border-radius: 50%; background: var(--c); pointer-events: none; }
+.pinch.herb { width: 11px; height: 7px; border-radius: 100% 0; }
+
 @media (max-width: 900px) {
   .hero .wrap, .row, .get, .people { grid-template-columns: 1fr; }
   .stage { max-width: 430px; width: 100%; margin-inline: auto; }
