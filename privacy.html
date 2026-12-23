@@ -55,18 +55,19 @@
 
         <h2>Your account</h2>
         <p>When you register, we store your username, email address and password on our server. The password is stored only as a hash, so we can’t read it. We use this information to sign you in and to help you reset your password.</p>
+      <p>To check that the email address is yours, we send a code to it and create the account once you enter the code. If you don’t, the details you entered are deleted soon after the code expires, which is after 15 minutes. To stop abuse, we count the codes requested for each email address and IP address, stored only in a scrambled form, and delete these counts after about two days.</p>
         <p>If you ask to reset your password, we email you a code that works for 15 minutes.</p>
         <p>If you sign in with Google, we create an account on our server with your name, your email address and the ID Google uses for your account. We don’t receive your Google password. The app also keeps your name and email address on your phone.</p>
 
         <h2>AI features</h2>
-        <p>The AI chef and food and receipt scanning use Google’s Gemini service. The app sends your request to our server, which passes on to Google only what the feature needs:</p>
+        <p>The AI chef and the scanning of food, receipts and meals use Google’s Gemini service. The app sends your request to our server, which passes on to Google only what the feature needs:</p>
         <ul>
             <li><strong>AI chef:</strong> your message. In the Chef tab, when the chat shows that it’s using your diet and pantry, it also sends your diet, the foods you avoid and what’s in your pantry. Questions asked in cook mode always include these if you’ve filled them in, along with details of the recipe you’re cooking and your previous question and its answer.</li>
-            <li><strong>Scanning:</strong> the photo you take or choose. We don’t keep a copy on our server.</li>
+            <li><strong>Scanning:</strong> the photo you take or choose, and for a meal, the language of the app. We don’t keep a copy on our server, and the calories and nutrients we show are not saved.</li>
         </ul>
         <p>We don’t add your name, email address or account to these requests. Google may use what is sent, and the answers, to improve its products, and people working for Google may review it. <strong>Please don’t include personal, medical or confidential information in your messages or photos.</strong> You can use the rest of the app without the AI features.</p>
-        <p>To apply the daily limits, the app sends our server a random ID created for your installation. We count requests by this ID and by IP address, both stored only in a scrambled form, and delete these counts after about two days. We don’t save your messages or the answers on our server.</p>
-        <p>AI answers can be wrong, and so can the times and calories shown on recipes. Always check labels yourself if you have an allergy or a health condition.</p>
+        <p>You need an account with a confirmed email address, or a Google account, to use the AI features. To apply the daily limits, the app sends our server your account and an ID made from your phone’s Android ID, which stays the same if you reinstall the app. We can’t turn it back into the Android ID, and other companies’ apps get a different one. We count requests by account, by this ID and by IP address, all stored only in a scrambled form, and delete these counts after about two days. Older versions of the app send a random ID instead, and no account. We don’t save your messages or the answers on our server.</p>
+        <p>AI answers can be wrong, and so can the times and calories shown on recipes and the calories and nutrients estimated from a photo. They are not medical advice. Always check labels yourself if you have an allergy or a health condition.</p>
 
         <h2>Location</h2>
         <p>If you allow it, the app uses your location to find out which country you’re in and suggest recipes from there. Your phone’s location services, provided by Google on most phones, turn your position into a country name. We don’t send your location to our server or save it. You can refuse, or change your mind in your phone’s settings, and everything else keeps working.</p>
@@ -79,7 +80,7 @@
         <ul>
             <li><strong>Render</strong> runs our server, and <strong>MongoDB Atlas</strong> stores its database. (<a href="https://render.com/privacy">Render</a>, <a href="https://www.mongodb.com/legal/privacy-policy">MongoDB</a>)</li>
             <li><strong>Google</strong> provides Gemini, Google sign-in, location services, and this website’s fonts. (<a href="https://policies.google.com/privacy">Google</a>)</li>
-            <li><strong>Brevo</strong> sends the emails with password reset codes, so it receives your email address and username. (<a href="https://www.brevo.com/legal/privacypolicy/">Brevo</a>)</li>
+            <li><strong>Brevo</strong> sends the emails with sign-up and password reset codes, so it receives your email address and username. (<a href="https://www.brevo.com/legal/privacypolicy/">Brevo</a>)</li>
             <li><strong>TheMealDB</strong>, <strong>Wikimedia</strong> and <strong>Public Domain Recipes</strong> provide the recipe and ingredient pictures. (<a href="https://www.themealdb.com/">TheMealDB</a>, <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">Wikimedia</a>, <a href="https://publicdomainrecipes.com/">Public Domain Recipes</a>)</li>
             <li><strong>GitHub</strong> hosts this website and our discussions. (<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a>)</li>
         </ul>
