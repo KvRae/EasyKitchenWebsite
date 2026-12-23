@@ -258,7 +258,8 @@ a.store:active { transform: scale(.97); }
 .person img { flex: none; width: 112px; height: 112px; border-radius: 50%; object-fit: cover; background: var(--tomato-soft); }
 .person p { color: var(--ink-soft); }
 .links { display: flex; flex-wrap: wrap; gap: 4px 18px; margin-top: 8px; font-weight: 500; font-size: .95rem; }
-.community { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 28px; margin-top: 72px; }
+.community { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 28px; }
+.people + .community { margin-top: 72px; }
 .community div:first-child { max-width: 540px; }
 .community .lead { margin-top: 10px; }
 
