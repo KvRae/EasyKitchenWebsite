@@ -1,4 +1,5 @@
 /* Easy Kitchen website. Colours and fonts follow the Android app (ui/theme/Color.kt, Type.kt). */
+/* After changing this file, raise ?v= on its link in index.html, privacy.html and terms.html, so browsers do not use an old copy. */
 :root {
   --tomato: #e4572e;
   --tomato-dark: #b93c1a;
@@ -208,12 +209,20 @@ a.store:active { transform: scale(.97); }
 .nutrients li { --bar: var(--tomato); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; }
 .nutrients li:nth-child(2) { --bar: var(--herb); }
 .nutrients li:nth-child(3) { --bar: var(--saffron); }
+.nutrients li:nth-child(4) { --bar: #3f8ea3; }
 .nutrients span { color: var(--ink-soft); font-weight: 500; }
 .nutrients li::after { content: ""; flex: 0 0 100%; height: 8px; border-radius: 9px; background: linear-gradient(var(--bar), var(--bar)) 0 / var(--share) 100% no-repeat var(--cream-deep); }
 .eaten { display: grid; gap: 8px; font-size: .95rem; line-height: 1.4; }
 .eaten li { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 16px; border-radius: 16px; background: var(--cream-deep); }
 .eaten small { display: block; color: var(--ink-soft); font-size: .8rem; }
 .eaten b { font-weight: 600; white-space: nowrap; }
+.new { width: fit-content; margin-bottom: 14px; padding: 4px 14px; border-radius: 99px; background: var(--herb-soft); color: #2f5a27; font-size: .85rem; font-weight: 600; }
+.ideas { display: grid; gap: 10px; }
+.ideas li { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; padding: 10px; border-radius: 20px; background: var(--cream-deep); font-size: .92rem; line-height: 1.4; }
+.ideas img { width: 58px; height: 58px; border-radius: 15px; object-fit: cover; }
+.ideas p { flex: 1 1 120px; }
+.ideas b { display: block; }
+.ideas span { padding: 3px 12px; border-radius: 99px; background: var(--herb-soft); color: #2f5a27; font-size: .8rem; font-weight: 600; }
 
 /* Extras */
 .extras { background: var(--paper); }
@@ -364,8 +373,8 @@ a.store:active { transform: scale(.97); }
 @keyframes wiggle { 25% { transform: rotate(-9deg) scale(1.08); } 60% { transform: rotate(7deg) scale(1.08); } }
 
 /* The contents of each panel arrive one after the other */
-.motion .row :is(.ticks li, .items li, .match, .week li, .shop, .chat p, .nutrients li, .eaten li) { opacity: 0; transform: translateY(16px); transition: opacity .5s var(--wait, .35s), transform .6s var(--wait, .35s) cubic-bezier(.2, .9, .3, 1.3); }
-.motion .row.in :is(.ticks li, .items li, .match, .week li, .shop, .chat p, .nutrients li, .eaten li) { opacity: 1; transform: none; }
+.motion .row :is(.ticks li, .items li, .match, .week li, .shop, .chat p, .nutrients li, .eaten li, .ideas li) { opacity: 0; transform: translateY(16px); transition: opacity .5s var(--wait, .35s), transform .6s var(--wait, .35s) cubic-bezier(.2, .9, .3, 1.3); }
+.motion .row.in :is(.ticks li, .items li, .match, .week li, .shop, .chat p, .nutrients li, .eaten li, .ideas li) { opacity: 1; transform: none; }
 .motion .row li:nth-child(2) { --wait: .5s; }
 .motion .row li:nth-child(3) { --wait: .65s; }
 .motion .row li:nth-child(4) { --wait: .8s; }

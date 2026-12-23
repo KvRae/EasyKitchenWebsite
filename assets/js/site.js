@@ -477,7 +477,7 @@
       const begin = performance.now() + 700;
       const count = (now) => {
         const t = clamp((now - begin) / 1400);
-        element.textContent = `${Math.round(total * (1 - (1 - t) ** 4))}+`;
+        element.textContent = `${Math.round(total * (1 - (1 - t) ** 4)).toLocaleString('en')}+`;
         if (t < 1) requestAnimationFrame(count);
       };
       requestAnimationFrame(count);
