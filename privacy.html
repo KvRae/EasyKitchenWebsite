@@ -31,7 +31,7 @@
 
     <main class="legal">
         <h1>Privacy Policy</h1>
-        <p class="last-updated">Effective as of December 23, 2026</p>
+        <p class="last-updated">Effective as of December 27, 2026</p>
         <p><strong>Easy Kitchen</strong> is a free app made by Karam Mannai and Med. Yassin Khabtheni (“we”). This policy explains what information the app and this website use, why, and what you can do about it.</p>
 
         <h2>In short</h2>
@@ -40,6 +40,7 @@
             <li>Your pantry, meal plan, journal, diet, allergies, what you eat and drink and your body details are kept on your phone, not on our server.</li>
             <li>If you create an account, our server stores your username, email address and a protected form of your password. If you sign in with Google, it stores your Google account ID instead of a password you chose.</li>
             <li>What you send to the AI chef, and the photos you scan, go to Google to be answered.</li>
+            <li>If you share a recipe, Google’s AI checks it, and then everyone can see it with your username.</li>
         </ul>
 
         <h2>Information kept on your phone</h2>
@@ -65,24 +66,31 @@
         <ul>
             <li><strong>AI chef:</strong> your message. In the Chef tab, when the chat shows that it’s using your diet and pantry, it also sends your diet, the foods you avoid and what’s in your pantry. Questions asked in cook mode always include these if you’ve filled them in, along with details of the recipe you’re cooking and your previous question and its answer.</li>
             <li><strong>Scanning:</strong> the photo you take or choose, and for a meal, the language of the app and the name of the dish if you give it. Our server keeps neither the photo, the name, nor the calories and nutrients we show. They are saved on your phone, and you can undo, change or remove them.</li>
+            <li><strong>Filling in a recipe:</strong> when you tap “Fill in with AI”, the recipe as you have written it so far, or the dish and foods found in your meal scan, and the language of the app. Our server doesn’t keep it unless you then share the recipe.</li>
         </ul>
         <p>We don’t add your name, email address or account to these requests. Google may use what is sent, and the answers, to improve its products, and people working for Google may review it. <strong>Please don’t include personal, medical or confidential information in your messages or photos.</strong> You can use the rest of the app without the AI features.</p>
         <p>You need an account with a confirmed email address, or a Google account, to use the AI features. To apply the daily limits, the app sends our server your account and an ID made from your phone’s Android ID, which stays the same if you reinstall the app. We can’t turn it back into the Android ID, and other companies’ apps get a different one. We count requests by account, by this ID and by IP address, all stored only in a scrambled form, and delete these counts after about two days. Older versions of the app send a random ID instead, and no account. We don’t save your messages or the answers on our server.</p>
         <p>AI answers can be wrong, and so can the times and calories shown on recipes, the calories and nutrients estimated from a photo, and the daily needs the app works out. They are not medical advice. Always check labels yourself if you have an allergy or a health condition.</p>
 
+        <h2>Recipes you share, and reports</h2>
+        <p>Sharing a recipe is your choice. When you do, our server stores what you wrote and links it to your account. It sends the text of the recipe, without your name or email address, and your photo of the dish if you add one, to Google’s Gemini service, which checks, corrects and translates it and chooses a photo. If the recipe is accepted, everyone who uses Easy Kitchen can see it with your username. If your username is an email address, only the part before the @ is shown. If you signed in with Google, your username is the name of your Google account. The app shows you this name before you send a recipe.</p>
+        <p>A photo you add is kept in online storage (Supabase), without hidden details such as where it was taken. If it isn’t used, or the recipe isn’t accepted, we delete it. If you share a scanned meal, its photo is added to the form, and you can take it out before you send the recipe.</p>
+        <p>You can remove a recipe at any time in “My shared recipes”. It then disappears from our server together with your photo, and from other people’s phones when their app next updates its recipes. Deleting your account also removes your recipes.</p>
+        <p>If you report a recipe, our server stores your report with your account and a scrambled form of your phone’s ID, so that each person counts once, and emails us the reason and what you wrote, without your name. We don’t tell the author who reported it. A shared recipe can be hidden automatically after several reports. If someone shared your photo or your recipe without your permission, open it in the app, choose “Report a problem” and then “Please remove my photo or recipe”. We can delete it for good.</p>
         <h2>Location</h2>
         <p>If you allow it, the app uses your location to find out which country you’re in and suggest recipes from there. Your phone’s location services, provided by Google on most phones, turn your position into a country name. We don’t send your location to our server or save it. You can refuse, or change your mind in your phone’s settings, and everything else keeps working.</p>
 
         <h2>Camera, photos and notifications</h2>
-        <p>Photos are used only when you take or choose one to scan. The app only sends notifications if you allow them.</p>
+        <p>Photos are used only when you take or choose one to scan or to add to a recipe. The app only sends notifications if you allow them.</p>
 
         <h2>Companies that help us run the service</h2>
         <p>Like any online service, these companies receive technical information such as your IP address when your phone or browser connects to them:</p>
         <ul>
             <li><strong>Render</strong> runs our server, and <strong>MongoDB Atlas</strong> stores its database. (<a href="https://render.com/privacy">Render</a>, <a href="https://www.mongodb.com/legal/privacy-policy">MongoDB</a>)</li>
             <li><strong>Google</strong> provides Gemini, Google sign-in, location services, and this website’s fonts. (<a href="https://policies.google.com/privacy">Google</a>)</li>
-            <li><strong>Brevo</strong> sends the emails with sign-up and password reset codes, so it receives your email address and username. (<a href="https://www.brevo.com/legal/privacypolicy/">Brevo</a>)</li>
-            <li><strong>TheMealDB</strong>, <strong>Wikimedia</strong> and <strong>Public Domain Recipes</strong> provide the recipe and ingredient pictures. (<a href="https://www.themealdb.com/">TheMealDB</a>, <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">Wikimedia</a>, <a href="https://publicdomainrecipes.com/">Public Domain Recipes</a>)</li>
+            <li><strong>Brevo</strong> sends the emails with sign-up and password reset codes, so it receives your email address and username. It also delivers the reports about recipes to us. (<a href="https://www.brevo.com/legal/privacypolicy/">Brevo</a>)</li>
+            <li><strong>TheMealDB</strong>, <strong>Wikimedia</strong>, <strong>Public Domain Recipes</strong> and <strong>Flickr</strong> provide the recipe and ingredient pictures. (<a href="https://www.themealdb.com/">TheMealDB</a>, <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">Wikimedia</a>, <a href="https://publicdomainrecipes.com/">Public Domain Recipes</a>, <a href="https://www.flickr.com/help/privacy">Flickr</a>)</li>
+            <li><strong>Supabase</strong> stores the photos that people share with their recipes. (<a href="https://supabase.com/privacy">Supabase</a>)</li>
             <li><strong>GitHub</strong> hosts this website and our discussions. (<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a>)</li>
         </ul>
         <p>These companies may process information in countries other than yours. Links in the app and on this website, such as recipe videos, open services with their own privacy policies.</p>
@@ -91,7 +99,7 @@
         <p>This website doesn’t set cookies or use analytics.</p>
 
         <h2>How long we keep information</h2>
-        <p>We keep your account until you ask us to delete it. Information on your phone stays there until you delete it.</p>
+        <p>We keep your account and the recipes you share until you delete them or ask us to. Information on your phone stays there until you delete it.</p>
 
         <h2>Your choices and rights</h2>
         <p>You can ask us for a copy of your account information, or ask us to correct or delete it. Write to <a href="mailto:kmannai@micla.info">kmannai@micla.info</a> from the email address of your account, and we will answer within 30 days. Depending on where you live, you may have other rights, including the right to complain to your data protection authority.</p>
